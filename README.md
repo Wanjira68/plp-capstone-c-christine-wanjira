@@ -5,6 +5,7 @@
 This capstone analyses county-level nurse staffing gaps in Level 2 healthcare facilities across Kenya's 47 counties.
 
 The project uses data from the Kenya Health Facility Census Report, September 2023, published by the Ministry of Health.
+[View the interactive Looker Studio dashboard](https://datastudio.google.com/reporting/2b32c3f6-d989-402c-b271-cfe00691e9a3)
 
 ## Business Problem
 
