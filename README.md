@@ -117,12 +117,14 @@ plp-capstone-c-christine-wanjira/
 │   └── queries.sql
 │
 ├── reports/
-│   ├── dashboard.png
+│   ├── data_quality_audit.md
 │   ├── executive_summary.md
-│   ├── kpi_scorecard.csv
-│   ├── slides.pdf
+│   ├── executive_summary.pdf
+│   ├── dashboard.png
 │   ├── stakeholder_summary.xlsx
-│   └── statistical_results.csv
+│   ├── kpi_scorecard.csv
+│   ├── statistical_results.csv
+│   └── slides.pdf
 │
 ├── requirements.txt
 └── .gitignore
