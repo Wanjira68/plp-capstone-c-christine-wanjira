@@ -15,6 +15,32 @@ Uneven distribution of healthcare workers may affect the ability of facilities t
 
 Which counties have the highest proportions of Level 2 facilities with fewer than three nurses?
 
+## Project Brief
+
+### Stakeholder
+The Ministry of Health and county health departments in Kenya.
+
+### Business Decision
+Identify counties with high proportions of Level 2 healthcare facilities having fewer than three nurses, to support further investigation and evidence-based workforce planning.
+
+### Analytical Questions
+1. Which counties have the highest and lowest nurse staffing gap percentages?
+2. How many Level 2 facilities have fewer than three nurses across the 47 counties?
+3. How are counties distributed across the project's staffing gap categories?
+4. Is there an association between the total number of Level 2 facilities and the staffing gap percentage?
+5. Which former-province groupings have the highest county-level staffing gaps?
+
+### Success Criteria
+- Analyse all 47 counties.
+- Validate facility counts and staffing gap percentages.
+- Produce reproducible cleaning and analysis outputs.
+- Calculate and interpret key performance indicators.
+- Identify counties requiring further staffing investigation.
+- Deliver an interactive dashboard and stakeholder-friendly reports.
+
+### Data Source
+Kenya Ministry of Health, *Kenya Health Facility Census Report*, September 2023, Table 17. Accessed 6 December 2026. The source's reuse licence terms have not been independently verified.
+
 ## Key Findings
 
 - The dataset covers all 47 counties and 4,172 Level 2 facilities.
