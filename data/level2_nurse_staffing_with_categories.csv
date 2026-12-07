@@ -1,0 +1,48 @@
+County,Total_Level2_Facilities,Facilities_Less_Than_3_Nurses,Staffing_Gap_Percent,Gap_Category
+Nairobi,66,28,42.4,Lower gap
+Mombasa,40,27,67.5,Lower gap
+Kiambu,81,61,75.3,Moderate gap
+Nakuru,158,127,80.4,Moderate gap
+Bungoma,124,101,81.5,Moderate gap
+Uasin Gishu,113,94,83.2,Moderate gap
+Kisumu,72,61,84.7,Moderate gap
+Trans Nzoia,59,50,84.7,Moderate gap
+Lamu,36,31,86.1,Moderate gap
+Wajir,72,62,86.1,Moderate gap
+Meru,130,112,86.2,Moderate gap
+Kakamega,125,108,86.4,Moderate gap
+Busia,74,64,86.5,Moderate gap
+Garissa,50,44,88.0,Moderate gap
+Bomet,70,62,88.6,Moderate gap
+Isiolo,28,25,89.3,Moderate gap
+Nyeri,107,96,89.7,Moderate gap
+Kisii,83,75,90.4,High gap
+Taita Taveta,52,47,90.4,High gap
+Migori,118,107,90.7,High gap
+Muranga,121,110,90.9,High gap
+Kilifi,118,108,91.5,High gap
+Siaya,113,104,92.0,High gap
+Tharaka Nithi,100,92,92.0,High gap
+Turkana,136,126,92.6,High gap
+Machakos,99,92,92.9,High gap
+Tana River,45,42,93.3,High gap
+Kericho,122,114,93.4,High gap
+Vihiga,52,49,94.2,High gap
+Laikipia,70,66,94.3,High gap
+West Pokot,116,110,94.8,High gap
+Embu,80,76,95.0,High gap
+Nandi,121,115,95.0,High gap
+Nyamira,66,63,95.5,High gap
+Narok,71,68,95.8,High gap
+Kajiado,85,82,96.5,High gap
+Kwale,143,138,96.5,High gap
+Baringo,183,177,96.7,High gap
+Mandera,62,60,96.8,High gap
+Makueni,112,109,97.3,High gap
+Elgeyo Marakwet,92,90,97.8,High gap
+Nyandarua,54,53,98.1,High gap
+Kitui,180,177,98.3,High gap
+Marsabit,69,68,98.6,High gap
+Homa Bay,11,11,100.0,High gap
+Kirinyaga,43,43,100.0,High gap
+Samburu,50,50,100.0,High gap
